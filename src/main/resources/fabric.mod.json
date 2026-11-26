@@ -3,16 +3,27 @@
   "id": "stats-per-world",
   "version": "${version}",
   "name": "StatsPerWorld",
-  "description": "",
+  "description": "Separation of achievements and statistics per world in Minecraft Pre-1.7",
   "authors": [
-    "RedLime"
+    {
+      "name": "RedLime",
+      "contact": {
+        "homepage": "https://github.com/RedLime"
+      }
+    }
   ],
+  "contact": {
+    "homepage": "https://github.com/RedLime/StatsPerWorld",
+    "sources": "https://github.com/RedLime/StatsPerWorld",
+    "issues": "https://github.com/RedLime/StatsPerWorld/issues"
+  },
   "license": "MIT",
   "environment": "client",
   "mixins": [
     "statsperworld.mixins.json"
   ],
   "depends": {
-    "minecraft": "<1.3-alpha.12.18.a"
+    "minecraft": "${minecraft}",
+    "fabricloader": ">=0.15"
   }
 }

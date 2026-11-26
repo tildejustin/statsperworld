@@ -1,11 +1,17 @@
 {
   "required": true,
+  "minVersion": "0.8",
   "package": "com.redlimerl.mcsr.statsperworld.mixin",
   "compatibilityLevel": "JAVA_8",
+  "client": [],
   "mixins": [
     "MinecraftMixin"
   ],
   "injectors": {
     "defaultRequire": 1
+  },
+  "overwrites": {
+    "conformVisibility": true,
+    "requireAnnotations": true
   }
 }
